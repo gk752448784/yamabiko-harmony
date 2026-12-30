@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Yamabiko Tsubasa VPN module"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "Yamabiko HarmonyOS VPN Client"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Yamabiko"
+    },
+    {
+      "name": "VpnAbility_label",
+      "value": "Tsubasa VPN"
+    },
+    {
+      "name": "VpnAbility_desc",
+      "value": "Tsubasa FEC/HARQ VPN Tunnel Extension"
+    }
+  ]
+}

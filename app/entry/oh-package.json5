@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "0.1.0",
+  "description": "Yamabiko HarmonyOS entry module",
+  "main": "",
+  "author": "",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "dependencies": {
+    "libtsubasa_napi.so": "file:./src/main/cpp/types/libtsubasa_napi"
+  }
+}

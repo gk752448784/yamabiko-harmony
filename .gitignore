@@ -1,0 +1,23 @@
+# Build artifacts & compiled binaries
+core/out/
+app/dist/
+app/build/
+app/.hvigor/
+app/oh_modules/
+app/entry/build/
+app/entry/.cxx/
+app/entry/oh_modules/
+app/entry/libs/
+app/entry/src/main/cpp/include/libtsubasa_core.h
+*.hap
+*.hsp
+*.app
+*.so
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.idea/
+.vscode/
